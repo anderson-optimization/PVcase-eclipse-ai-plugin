@@ -1,8 +1,8 @@
 {
   "name": "pvcase-eclipse",
   "displayName": "PVcase Eclipse",
-  "version": "0.1.1",
-  "description": "Early access to PVcase Eclipse: sign in with PVcase and get a greeting today. Site search, yield, financials, design and reporting arrive in later releases.",
+  "version": "0.2.0",
+  "description": "Early access to PVcase Eclipse: sign in with PVcase, see who you are signed in as and what works today. Site search, yield, financials, design and reporting arrive in later releases.",
   "author": {
     "name": "PVcase"
   },

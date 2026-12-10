@@ -10,7 +10,7 @@
     {
       "name": "pvcase-eclipse",
       "source": "./plugins/pvcase-eclipse",
-      "description": "Early access to PVcase Eclipse: sign in with PVcase and get a greeting today. Site search, yield, financials, design and reporting arrive in later releases."
+      "description": "Early access to PVcase Eclipse: sign in with PVcase, see who you are signed in as and what works today. Site search, yield, financials, design and reporting arrive in later releases."
     }
   ]
 }

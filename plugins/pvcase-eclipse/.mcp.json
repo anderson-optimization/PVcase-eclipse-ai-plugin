@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pvcase-eclipse": {
+      "type": "http",
+      "url": "https://eclipse.mcp.pvcase.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pvcase-eclipse",
+  "displayName": "PVcase Eclipse",
+  "version": "0.1.1",
+  "description": "Early access to PVcase Eclipse: sign in with PVcase and get a greeting today. Site search, yield, financials, design and reporting arrive in later releases.",
+  "author": {
+    "name": "PVcase"
+  },
+  "homepage": "https://pvcase.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "https://github.com/anderson-optimization/PVcase-eclipse-ai-plugin",
+  "privacyPolicyUrl": "https://pvcase.com/privacy-policy"
+}

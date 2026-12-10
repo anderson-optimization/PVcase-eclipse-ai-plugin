@@ -1,0 +1,16 @@
+{
+  "name": "pvcase-eclipse",
+  "owner": {
+    "name": "PVcase"
+  },
+  "metadata": {
+    "description": "Claude plugins for PVcase Eclipse."
+  },
+  "plugins": [
+    {
+      "name": "pvcase-eclipse",
+      "source": "./plugins/pvcase-eclipse",
+      "description": "Early access to PVcase Eclipse: sign in with PVcase and get a greeting today. Site search, yield, financials, design and reporting arrive in later releases."
+    }
+  ]
+}

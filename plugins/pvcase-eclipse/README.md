@@ -17,5 +17,5 @@ company's data and permissions.
 
 ## Install
 
-In Claude Code, run `/plugin marketplace add anderson-optimization/PVcase-eclipse-ai-plugin`, then
-`/plugin install pvcase-eclipse@pvcase-eclipse`.
+Step-by-step instructions for Claude.ai, the Claude desktop and mobile apps, and Claude Code:
+https://github.com/anderson-optimization/PVcase-eclipse-ai-plugin/blob/main/install/claude.md

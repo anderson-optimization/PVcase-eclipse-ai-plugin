@@ -2,7 +2,11 @@
   "mcpServers": {
     "pvcase-eclipse": {
       "type": "http",
-      "url": "https://eclipse.mcp.pvcase.com/mcp"
+      "url": "https://eclipse.pvcase.com/mcp",
+      "oauth": {
+        "clientId": "icqRnYsGYjjQbyV1VSTuxgLef3CefQa7",
+        "callbackPort": 38517
+      }
     }
   }
 }

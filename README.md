@@ -1,10 +1,23 @@
-# PVcase Eclipse plugin for Claude
+# PVcase Eclipse for AI assistants
 
-This repository is the Claude plugin marketplace for PVcase Eclipse. It is published automatically from the PVcase
-Eclipse source repository on every release: do not edit it here.
+PVcase Eclipse connects AI assistants to PVcase, software for solar project development. You sign in with your PVcase
+account, and the assistant then acts as you, with your own PVcase permissions and your company's data.
 
-The plugin connects Claude to the PVcase Eclipse MCP server at https://eclipse.mcp.pvcase.com/mcp. You sign in with your
-PVcase account the first time Claude uses it, and Claude then acts as you, with your company's data and permissions.
+**Early access (alpha).** Today it tells you which PVcase account and company it acts as, and what works today and what
+is planned. Site search, yield, financials, design and reporting arrive in later releases.
 
-To install it in Claude Code, run `/plugin marketplace add anderson-optimization/PVcase-eclipse-ai-plugin`, then
-`/plugin install pvcase-eclipse@pvcase-eclipse`.
+## Install
+
+| Assistant | Instructions |
+| --- | --- |
+| Claude (Claude.ai, Claude desktop and mobile apps, Claude Code) | [Install in Claude](install/claude.md) |
+
+More assistants will follow.
+
+## About this repository
+
+This repository is the Claude plugin marketplace for PVcase Eclipse, published automatically from the PVcase Eclipse
+source repository on every release: do not edit it here. The server is `https://eclipse.pvcase.com/mcp`.
+
+- Privacy policy: https://pvcase.com/privacy-policy
+- Support: https://help.pvcase.com/hc/en-us

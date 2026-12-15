@@ -1,8 +1,8 @@
 {
   "name": "pvcase-eclipse",
   "displayName": "PVcase Eclipse",
-  "version": "0.3.0",
-  "description": "Early access to PVcase Eclipse: sign in with PVcase, see who you are signed in as and what works today. Site search, yield, financials, design and reporting arrive in later releases.",
+  "version": "0.4.0",
+  "description": "Early access to PVcase Eclipse: sign in with PVcase to find solar modules and inverters in your company's component library or the PVcase catalogue, and add, change or delete your company's own.",
   "author": {
     "name": "PVcase"
   },

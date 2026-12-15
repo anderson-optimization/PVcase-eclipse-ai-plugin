@@ -37,6 +37,7 @@ PVcase account, as below.
 
 1. In a chat, click **+** in the lower left, hover **Connectors** and turn **PVcase Eclipse** on.
 2. Type `hello`. Claude greets you by name and says which PVcase account and company it acts as.
+3. Ask about components, for example the prompts in [What you can ask](#what-you-can-ask).
 
 The connector you added in the browser also works in the desktop and mobile apps signed in to the same Claude account.
 
@@ -82,6 +83,7 @@ Then start Claude Code.
 2. Choose to sign in. Your browser opens the PVcase login page, which says "to continue to PVcase Eclipse Local".
 3. Sign in with your PVcase account. When the browser says you can close the page, go back to Claude Code.
 4. Type `hello`. Claude greets you by name and says which PVcase account and company it acts as.
+5. Ask about components, for example the prompts in [What you can ask](#what-you-can-ask).
 
 Claude Code keeps you signed in and refreshes the sign-in by itself.
 
@@ -113,3 +115,19 @@ claude plugin marketplace remove pvcase-eclipse
 - **`/mcp` lists PVcase Eclipse twice:** you also added the connector in Claude.ai, and Claude Code signed in with your
   Claude.ai account shows it too. Both act as you; turn one of them off in `/mcp`.
 - **Anything else:** https://help.pvcase.com/hc/en-us
+
+## What you can ask
+
+PVcase Eclipse works with PVcase's component library of solar modules and inverters: your company's own components and
+the PVcase catalogue. For example:
+
+- `What does NOCT mean for a solar module, and in which unit does PVcase store it?`
+- `Find modules between 500 and 600 W in our component library.`
+- `Search the PVcase catalogue for inverters between 100 and 300 kW.`
+- `Add the module from this datasheet to our component library.` (with the datasheet attached)
+- `Change the NOCT of that module to 45 °C.`
+- `Delete that module from our component library.`
+
+Claude acts as you, with your PVcase permissions. Your company's components are shared with everyone in your company, so
+a change or a deletion applies to all of them. PVcase catalogue components cannot be changed or deleted; to use one in
+your work, Claude uses your company's own copy of it. Ask `What can PVcase Eclipse do?` for the full list.
